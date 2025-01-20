@@ -64,10 +64,10 @@ With the **Linux VM** shut down, I edited its configuration as well. I added the
 I made the same changes to this VM’s configuration file.
 
 ```text
-nvme0:0.fileName = "V:\Virtual\VMware\Virtual Lab\Virtual Lab-Data.vmdk"
-nvme0:0.present = "TRUE"
-nvme0:0.mode = "independent-persistent"
-nvme0:0.sharing = "multi-writer"
+nvme0:1.fileName = "V:\Virtual\VMware\Virtual Lab\Virtual Lab-Data.vmdk"
+nvme0:1.present = "TRUE"
+nvme0:1.mode = "independent-persistent"
+nvme0:1.sharing = "multi-writer"
 ```
 
 ---
