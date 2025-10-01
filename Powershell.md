@@ -1,7 +1,7 @@
 ## Hyper-V CPU
 Get-VMProcessor -VMName
 
-**Enable virtualization/nested support for the VM CPU**
+**Enable virtualization/nested support for the VM CPU**  
 Set-VMProcessor -VMNane <vmname> -ExposeVirtualizationExtensions
 
 
